@@ -1,0 +1,14 @@
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\bin\Debug\net9.0\METHODS.exe
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\bin\Debug\net9.0\METHODS.deps.json
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\bin\Debug\net9.0\METHODS.runtimeconfig.json
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\bin\Debug\net9.0\METHODS.dll
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\bin\Debug\net9.0\METHODS.pdb
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.AssemblyInfoInputs.cache
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.AssemblyInfo.cs
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.csproj.CoreCompileInputs.cache
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.dll
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\refint\METHODS.dll
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.pdb
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\METHODS.genruntimeconfig.cache
+C:\Users\HOME\Desktop\Project\MGQS\METHODS\obj\Debug\net9.0\ref\METHODS.dll
